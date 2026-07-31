@@ -56,7 +56,10 @@ button:hover{
     object-fit:cover;
     display:block;
 }
-
+.hero:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+}
 /* Heading */
 h1{
     text-align:center;
